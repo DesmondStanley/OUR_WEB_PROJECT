@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Community logo">
+  <rect width="100" height="100" rx="28" fill="#12684a"/>
+  <g fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M34 34 19 50l15 16"/>
+    <path d="M66 34 81 50 66 66"/>
+  </g>
+  <path d="M56 30 44 70" stroke="#ffc65c" stroke-width="8" stroke-linecap="round"/>
+</svg>
