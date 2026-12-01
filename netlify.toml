@@ -1,0 +1,9 @@
+# This repository is a PHP + SQLite app ("WEB PROGRAMMING PROJECT/platform").
+# Netlify only serves static files and can't run PHP, so the app must be hosted on
+# a PHP host (e.g. XAMPP or a PHP web host).
+#
+# There's nothing to build. Netlify publishes only the small notice page in
+# netlify-site/, so the PHP source, config.php (which holds the admin password)
+# and the SQLite database are never served publicly.
+[build]
+  publish = "netlify-site"
